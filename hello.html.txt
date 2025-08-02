@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubnet Education Centre</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f9f9f9; color: #333; }
+    header { background: #004080; color: #fff; padding: 20px 0; text-align: center; }
+    nav ul { list-style: none; display: flex; justify-content: center; background: #003060; }
+    nav ul li { margin: 10px; }
+    nav ul li a { color: white; text-decoration: none; padding: 8px 15px; }
+    nav ul li a:hover { background: #0055aa; border-radius: 5px; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    .courses, .gallery { display: flex; flex-wrap: wrap; gap: 20px; }
+    .course, .gallery-item { flex: 1 1 calc(33.33% - 20px); background: #e6f0ff; padding: 20px; border-radius: 8px; }
+    form input, form textarea { width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc; }
+    form button { background: #004080; color: #fff; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; }
+    footer { background: #003060; color: white; text-align: center; padding: 20px 10px; }
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 50%;
+      font-size: 20px;
+      text-align: center;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hubnet Education Centre</h1>
+    <p>Empowering Future Through Technology</p>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>  <section id="home">
+    <h2>Welcome to Hubnet Coaching</h2>
+    <p>Join the best computer education institute in Boring Road, Patna. Learn from experts and get certified in trending courses.</p>
+  </section>  <section id="about">
+    <h2>About Us</h2>
+    <p>Hubnet Education Centre is dedicated to providing quality computer education. Our mission is to make every student tech-savvy and job-ready through hands-on training and expert guidance.</p>
+  </section>  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="courses">
+      <div class="course">Basic Computer Course (BCC)</div>
+      <div class="course">Tally with GST</div>
+      <div class="course">DCA (Diploma in Computer Applications)</div>
+      <div class="course">Python Programming</div>
+      <div class="course">Web Development</div>
+      <div class="course">Cyber Security Basics</div>
+    </div>
+  </section>  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <div class="gallery-item">Lab Photo</div>
+      <div class="gallery-item">Classroom</div>
+      <div class="gallery-item">Events</div>
+    </div>
+  </section>  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Boring Road, Patna<br>
+    ☎️ +91-XXXXXXXXXX</p>
+    <p>Send us a message:</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <h3>Find Us on Google Maps:</h3>
+    <iframe src="https://www.google.com/maps?q=Boring+Road+Patna&output=embed" width="100%" height="300" style="border:0;"></iframe>
+  </section>  <footer>
+    <p>&copy; 2025 Hubnet Education Centre. All rights reserved.</p>
+  </footer><a href="https://wa.me/91XXXXXXXXXX" class="whatsapp-btn" target="_blank">💬</a>
+
+</body>
+</html>
